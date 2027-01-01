@@ -1,0 +1,20 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>SakuKU</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="SakuKU"><meta name="theme-color" content="#0b7a4b"><meta name="apple-mobile-web-app-capable" content="yes">
+<style>@font-face{font-family:'Plus Jakarta Sans';font-weight:500;font-display:swap;src:url(font-500.woff2) format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(font-700.woff2) format('woff2')}@font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-display:swap;src:url(font-800.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:#f5fbf7;--k:#fff;--t:#0d2b1d;--g:#0b7a4b;--o:#ff7a1a;--garis:#cfe5d8}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1a13;--k:#13271d;--t:#eefaf3;--g:#0b7a4b;--garis:#2a4a39}}
+*{box-sizing:border-box}body{margin:0;font:500 15px/1.5 'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--t);padding:env(safe-area-inset-top) 0 calc(96px + env(safe-area-inset-bottom))}
+main{max-width:520px;margin:auto;padding:16px}h1{font-size:20px;font-weight:800;margin:14px 0 10px}
+button,input,select{font:inherit;color:var(--t);background:var(--k);border:1.5px solid var(--garis);border-radius:14px;padding:12px}button{font-weight:700;cursor:pointer}button:active{transform:scale(.97)}:focus-visible{outline:3px solid var(--o)}
+input,select{width:100%;margin:4px 0 10px}input[type=checkbox]{width:auto;margin-right:8px;accent-color:var(--g)}.p{background:var(--o);border-color:var(--o);color:#1f1000}
+header{display:flex;align-items:center;gap:8px;font-size:22px;font-weight:800}header img{width:40px;border-radius:12px}header i{font-style:normal;color:var(--o)}
+.total{margin:18px 0}.total b{display:block;font-size:38px;font-weight:800;letter-spacing:-1px}
+.pos{display:block;width:100%;text-align:left;margin-bottom:12px;padding:10px;border:0;border-radius:14px 14px 34px 34px;background:var(--c);color:var(--f)}
+.pos>span{display:block;border:1.5px dashed;border-radius:8px 8px 26px 26px;padding:10px 16px}.pos b{display:block;font-size:28px;font-weight:800}.pos small{font-weight:500}.pos .neg{color:inherit}
+.neg{color:#e5484d}.row{display:flex;gap:8px}.row>*{flex:1;min-width:0}
+.item{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;margin-bottom:8px;font-weight:500}.item span:last-child{white-space:nowrap;font-weight:800}
+nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:496px;margin:auto;display:flex;gap:4px;padding:6px;background:var(--k);border:1.5px solid var(--garis);border-radius:22px}nav button{flex:1;border:0;padding:10px 2px}nav .on{background:var(--g);color:#fff}
+dialog{color:var(--t);background:var(--bg);border:0;border-radius:24px;width:min(94vw,440px);padding:20px}dialog::backdrop{background:#0008}
+table{width:100%;border-collapse:collapse;background:var(--k);font-size:12px}td,th{padding:8px 4px;text-align:right;border-bottom:1px solid var(--garis)}td:first-child,th:first-child{text-align:left}.wrap{overflow-x:auto}
+.tag{font-style:normal;font-weight:700;font-size:11px;border-radius:99px;padding:2px 9px}.ring{background:var(--k);border:1.5px solid var(--garis);border-radius:18px;padding:14px;margin-bottom:12px}.ring>b{font-size:28px}.bar{display:flex;height:12px;border-radius:99px;overflow:hidden;background:var(--garis);margin:10px 0}.baris{display:flex;justify-content:space-between;margin-top:6px}
+</style></head><body><main id="m"></main><nav id="n"></nav><dialog id="d"></dialog><dialog id="c"></dialog><script src="app.js"></script></body></html>
